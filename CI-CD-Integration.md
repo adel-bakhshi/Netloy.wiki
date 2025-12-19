@@ -567,7 +567,7 @@ env:
 For complete working examples, see:
 
 - [Cross-platform Download Manager (CDM)](https://github.com/adel-bakhshi/CrossPlatformDownloadManager/tree/master/.github/workflows)
-- [Music Player in .Net Framework](https://github.com/adel-bakhshi/MusicPlayerProject/tree/master/.github/workflows)
+- [Music Player in .Net Framework](https://github.com/adel-bakhshi/MusicPlayerProject)
 
 ---
 
